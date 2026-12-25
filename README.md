@@ -1,12 +1,32 @@
 ## Run LogInsight
 
-You need Python 3 (tested on 3.13) and Node.js 20.9 or newer. Run everything
-from the project root unless a step says otherwise.
-
-**1. Get the code**
+You need [Python 3](https://www.python.org/downloads/) (tested on 3.13) and
+[Node.js](https://nodejs.org) 20.9 or newer. Then get the code:
 
 ```bash
 git clone -b llm_integration_and_dashboard https://github.com/Neil-Varghese/LogInsight.git
+```
+
+### The easy way
+
+Open the `LogInsight` folder and double-click:
+
+- **Windows:** `start.bat`
+- **Mac:** `start.command`
+- **Linux:** run `python3 start.py` in a terminal
+
+The first run installs everything and builds the dashboard, which can take several
+minutes. After that it starts quickly. Your browser opens by itself: click
+**Get started** and create an account. Keep the window open while you use
+LogInsight, and press Ctrl+C in it to stop.
+
+### Step by step
+
+Use this only if you'd rather not use the launcher.
+
+**1. Go to the project root**
+
+```bash
 cd LogInsight
 ```
 
@@ -51,7 +71,7 @@ GEMINI_API_KEY=your-key-here
 
 | What you see | What to do |
 |---|---|
-| `http://localhost:8000/` says "not found" | The dashboard isn't built yet. Do step 3. |
+| `http://localhost:8000/` says "not found" | The dashboard isn't built yet. Stop the server, then use the launcher or do step 3. |
 | "No test sets found" on the old page (`/frontend/`) | You aren't signed in. Sign in at http://localhost:8000/login/, then reload. |
 
 ### Test sets
